@@ -1,0 +1,19 @@
+{
+  "name": "gymapp-device",
+  "version": "1.0.0",
+  "description": "GymApp Fitness - Mi Band 9 Device App",
+  "main": "app.js",
+  "scripts": {
+    "build": "echo 'Build with Zepp OS IDE'",
+    "deploy": "echo 'Deploy with Zepp OS IDE'"
+  },
+  "keywords": [
+    "zepp-os",
+    "mi-band-9",
+    "fitness",
+    "heart-rate",
+    "steps"
+  ],
+  "author": "GymApp",
+  "license": "MIT"
+}

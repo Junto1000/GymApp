@@ -1,0 +1,52 @@
+{
+  "app": {
+    "appId": "com.gymapp.fitness",
+    "appName": "GymApp Fitness",
+    "appType": "app",
+    "version": {
+      "code": 1,
+      "name": "1.0.0"
+    },
+    "icon": "icon.png",
+    "vender": "GymApp",
+    "description": "Monitor de actividad física con sincronización"
+  },
+  "permissions": [
+    "device:os.bg_service",
+    "device:os.ble",
+    "data:user.hd.heart_rate",
+    "data:user.hd.steps"
+  ],
+  "runtime": {
+    "apiVersion": {
+      "compatible": "1.0.0",
+      "target": "1.0.1",
+      "minVersion": "1.0.0"
+    }
+  },
+  "targets": {
+    "414-1": {
+      "module": {
+        "page": {
+          "pages": [
+            "page/index"
+          ]
+        }
+      },
+      "platforms": [
+        {
+          "name": "l66-l66a",
+          "deviceSource": 414
+        }
+      ]
+    }
+  },
+  "i18n": {
+    "en-US": {
+      "appName": "GymApp Fitness"
+    },
+    "es-ES": {
+      "appName": "GymApp Fitness"
+    }
+  }
+}
